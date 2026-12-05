@@ -6,6 +6,8 @@ export default defineConfig({
   description: "Multi-agent orchestration system powered by OpenCode and MCP",
   lang: "en-US",
   head: [
+    // Page views, counted without cookies on the author's server (see public/hit.js).
+    ["script", { src: "/ai-dispatch/hit.js", defer: "" }],
     ["link", { rel: "icon", href: "/ai-dispatch/favicon.svg" }],
   ],
   themeConfig: {
